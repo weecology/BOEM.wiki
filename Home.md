@@ -2,7 +2,7 @@ Welcome to the BOEM wiki!
 
 Potential innovations to explore
 * Intelligent cropping with pre-zoomed levels based on bounding box density.
-* Label propogation after ground truth labeling.
+* Label propagation after ground truth labeling.
 * Leveraging INaturalist data to bolster species classifications.
 * Hierarchical models as implemented by the Stella Yu's group.
 
