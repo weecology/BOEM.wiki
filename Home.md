@@ -6,4 +6,5 @@ Potential innovations to explore
 * Leveraging INaturalist data to bolster species classifications.
 * Hierarchical models as implemented by the Stella Yu's group.
 * A labelstudio workflow that captures 'why' an image was sent to be annotated, and what date and version. 
+* Temperature scaling.
 
