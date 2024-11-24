@@ -8,3 +8,4 @@ Potential innovations to explore
 * A labelstudio workflow that captures 'why' an image was sent to be annotated, and what date and version. 
 * Temperature scaling.
 * Through gatornetwork chatgpt license, set up https://github.com/chenfei-wu/TaskMatrix, to interact with image database.
+* simulated data https://arxiv.org/pdf/2308.07766
