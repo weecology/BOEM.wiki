@@ -7,4 +7,4 @@ Potential innovations to explore
 * Hierarchical models as implemented by the Stella Yu's group.
 * A labelstudio workflow that captures 'why' an image was sent to be annotated, and what date and version. 
 * Temperature scaling.
-
+* Through gatornetwork chatgpt license, set up https://github.com/chenfei-wu/TaskMatrix, to interact with image database.
